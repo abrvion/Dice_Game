@@ -3,7 +3,7 @@
 ## Overview 🎖️
 > This is a dice game project based on JavaScript logic
 
-## Tech stack 
+## Tech stack 🚀
 - HTML
 - CSS
 - JS
