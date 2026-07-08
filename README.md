@@ -9,3 +9,5 @@
 - HTML
 - CSS
 - JS
+
+<img src="Screenshot 2026-07-08 235051.png" alt="the game">
