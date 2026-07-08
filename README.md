@@ -1,5 +1,7 @@
 # Dice Game 🎲🎲
 
+<img src="Screenshot 2026-07-08 235051.png" alt="the game">
+
 ### Visit the Game: https://storied-bienenstitch-4dbb1b.netlify.app/
 
 ## Overview 🎖️
@@ -10,4 +12,4 @@
 - CSS
 - JS
 
-<img src="Screenshot 2026-07-08 235051.png" alt="the game">
+
