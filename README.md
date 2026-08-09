@@ -7,6 +7,12 @@
 ## Overview 🎖️
 > This is a dice game project based on JavaScript logic
 
+## Feautures 🎲
+- fun to play
+- responsive
+- randomness
+- fair 
+
 ## Tech stack 🚀
 - HTML
 - CSS
